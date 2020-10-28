@@ -1,0 +1,2 @@
+Welcome to the penarth-pier-3d-model wiki!
+This project was started back on a rainy afternoon back in July 2020 when I made a very rough model of Penarth Pier in blender and decided to share the file I'd made.[Very first version of Penarth PIer in Blender](https://www.youtube.com/watch?v=5XD8q53GkQc)
