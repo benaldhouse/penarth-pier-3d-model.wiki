@@ -1,2 +1,3 @@
 Welcome to the penarth-pier-3d-model wiki!
 This project was started back on a rainy afternoon back in July 2020 when I made a very rough model of Penarth Pier in blender and decided to share the file I'd made.[Very first version of Penarth PIer in Blender](https://www.youtube.com/watch?v=5XD8q53GkQc)
+As you can see the model was far from sophisticated and very inaccurate. However, in some respects I had made some efforts at accuracy. I had spent some time looking at photos online of the pier and felt I had a pretty good idea of the number of legs it had along its length. I thought that if the legs were arranged in a square pattern then the shape of the deck would be easy enough to recreate.
